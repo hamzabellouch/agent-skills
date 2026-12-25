@@ -3,7 +3,7 @@
 <h3 align="center">One Standard. Multiple AI Assistants. Instant Domain Expertise.</h3>
 
 <p align="center">
-Equip <b>Google Antigravity</b>, <b>Claude Code</b>, <b>Cursor</b>, <b>Gemini CLI</b>, <b>Codex CLI</b>, <b>Windsurf</b>, and <b>Cline</b> with 850+ production-grade, standard-compliant agent skills.
+Equip <b>Google Antigravity</b>, <b>Claude Code</b>, <b>Cursor</b>, <b>Gemini CLI</b>, <b>Codex CLI</b>, <b>Windsurf</b>, and <b>Cline</b> with 900+ production-grade, standard-compliant agent skills.
 </p>
 
 
@@ -11,7 +11,7 @@ Equip <b>Google Antigravity</b>, <b>Claude Code</b>, <b>Cursor</b>, <b>Gemini CL
 
 ## Overview
 
-A curated, categorized collection of 850+ production-grade **Agent Skills** adhering to the open [Agent Skills Specification](https://agentskills.io/). This library empowers AI coding agents and autonomous assistants—including **Google Antigravity**, **Claude Code**, **Cursor**, **Gemini CLI**, **Codex CLI**, **Windsurf**, and **Cline**—with deep domain expertise, multi-step workflows, deterministic quality gates, and automated tool integrations.
+A curated, categorized collection of 900+ production-grade **Agent Skills** adhering to the open [Agent Skills Specification](https://agentskills.io/). This library empowers AI coding agents and autonomous assistants—including **Google Antigravity**, **Claude Code**, **Cursor**, **Gemini CLI**, **Codex CLI**, **Windsurf**, and **Cline**—with deep domain expertise, multi-step workflows, deterministic quality gates, and automated tool integrations.
 
 
 ### Repository Structure & Categories
@@ -22,7 +22,7 @@ The skills in this repository are organized into 9 core pillars categorized by g
 agent-skills/
 ├── Science/                                       # Natural sciences, health informatics, environment & earth sciences
 │   ├── Academic_Research_and_Methodology/         # Nature writing, academic peer review, research pipelines
-│   ├── BioTech_and_Health_Sciences/               # FHIR R4/R5, HL7 integration, DICOM imaging, healthcare APIs
+│   ├── BioTech_and_Health_Sciences/               # FHIR R4/R5, HL7, DICOM, Nextflow, single-cell RNA QC, scvi-tools
 │   ├── Environmental_and_Energy_Science/          # GHG protocol carbon accounting, smart grid telemetry
 │   └── Geospatial_and_Earth_Sciences/             # PostGIS, GeoJSON, Mapbox spatial analysis & remote sensing
 │
@@ -48,30 +48,30 @@ agent-skills/
 │   ├── Probability_Statistics_and_Information/    # Probability theory, mathematical statistics & Shannon information theory
 │   ├── Optimization_and_Game_Theory/              # Mathematical optimization, game theory, numerical methods & applied math
 │   ├── Mathematical_Methods_for_Physics_and_Engineering/ # Asymptotic analysis, special functions, tensor & variational methods
-│   ├── Statistics_and_Exploratory_Data_Analysis/  # Pandas/Polars EDA, statistical distributions, reproducible research
+│   ├── Statistics_and_Exploratory_Data_Analysis/  # Statistical analysis, data visualization, Pandas/Polars EDA
 │   └── Differential_Privacy_and_Synthetic_Data/   # Differential privacy mathematical mechanisms, synthetic tabular data
 │
 ├── Programming/                                   # Software engineering, backend, frontend, cloud, AI & low-level
 │   ├── Software_Engineering_Practices/            # Superpowers planning, TDD, code review, distributed architectures
-│   ├── Backend/                                   # Frameworks (FastAPI, Spring Boot), APIs (gRPC, REST), Databases, Events
-│   ├── Frontend/                                  # Modern frameworks (Vue, Nuxt, Svelte), Desktop (Tauri, Electron), i18n
+│   ├── Backend/                                   # FastAPI, Spring Boot, ASP.NET Core, gRPC, REST, Databases, Events
+│   ├── Frontend/                                  # Vue, Nuxt, Svelte, Responsive UI (DSH), Desktop (Tauri, Electron), i18n
 │   ├── Mobile/                                    # iOS SwiftUI, Android Jetpack Compose, Flutter, React Native Expo
-│   ├── Cloud_DevOps_and_Infrastructure/           # GCP, AWS/Azure, Kubernetes, Terraform IaC, Networking, Observability
-│   ├── Systems_and_Hardware/                      # Linux kernel & drivers, Embedded IoT (ESP32), FPGA EDA, Robotics (ROS 2)
-│   ├── AI_Engineering_and_Platforms/              # Agents (Gemini, Claude, MCP), Gemma 4 ecosystem & training, Vector DBs, MLOps
-│   ├── Data_Engineering/                          # PySpark, Delta Lake, dbt transformations, Airflow pipelines
+│   ├── Cloud_DevOps_and_Infrastructure/           # GCP, Azure (AKS/Compute/Storage/Deploy), AWS, Cloudflare, Vercel, Sentry
+│   ├── Systems_and_Hardware/                      # Linux kernel, ESP32, LiteRT Google Tensor, FPGA EDA, Robotics (ROS 2)
+│   ├── AI_Engineering_and_Platforms/              # Google Gemini/Gemma, Anthropic Claude, OpenAI, Microsoft Foundry, DeepSeek, MCP
+│   ├── Data_Engineering/                          # PySpark, dbt, Airflow, DuckDB/Polars, Jupyter, SQL queries
 │   ├── Web3_and_Blockchain/                       # Solidity & Foundry security, Anchor Solana Rust programs
 │   ├── Automation_and_Integration/                # n8n workflow automation, Zapier & Make integration patterns
-│   └── Testing_and_QA/                            # Playwright E2E automation, Cypress, k6 load testing
+│   └── Testing_and_QA/                            # Playwright E2E, Cypress, k6 load testing, CI test reliability
 │
 ├── Design/                                        # UI/UX design systems, component styling, branding & visual assets
 │   └── UI_UX_and_Design_Systems/                  # Anti-slop UI, UI/UX Pro Max, brand kits, design taste, web artifacts
 │
 ├── Art/                                           # Digital art, generative algorithms, 3D, audio & video media
-│   ├── Generative_and_Algorithmic_Art/            # Algorithmic p5.js art, canvas design, Slack GIF animations
+│   ├── Generative_and_Algorithmic_Art/            # Algorithmic p5.js art, OpenAI imagegen, Slack GIF animations
 │   ├── Game_Art_and_3D_Interactive/               # Unity DOTS/ECS C#, Unreal Engine 5 C++, Godot 4 GDScript
 │   ├── Spatial_Design_and_XR/                     # WebXR 3D spatial design, visionOS Swift spatial computing
-│   ├── Audio_Engineering_and_Sound_Design/        # Web Audio API synthesis, DSP audio filter effects
+│   ├── Audio_Engineering_and_Sound_Design/        # Web Audio synthesis, DSP effects, OpenAI speech & transcribe
 │   └── Digital_Media_and_Video_Production/        # FFmpeg ABR transcoding pipeline, WebRTC real-time media
 │
 ├── Reference/                                     # References, documentation, office automation & knowledge management
@@ -82,11 +82,14 @@ agent-skills/
 │   └── Methodologies_and_Interrogation/           # Requirements interviewing (interview-me), idea refinement
 │
 ├── Business/                                      # Enterprise, commerce, financial engineering & product operations
-│   ├── Fintech_and_Accounting/                    # Invoicing (ZATCA, Peppol), Payment Gateways (Stripe, PCI-DSS, FIX)
+│   ├── Fintech_and_Accounting/                    # Invoicing (ZATCA, Peppol), Payments (Stripe, PCI-DSS), Financial Analysis
+│   ├── Legal_and_Compliance/                      # Contract review, NDA triage, legal risk assessment
+│   ├── Human_Resources_and_People/                # Recruiting pipeline, interview prep, compensation analysis
+│   ├── Sales_and_RevOps/                          # Pipeline review, competitive intelligence
 │   ├── E_Commerce_and_Retail/                     # Shopify Liquid & App SDK, WooCommerce payment & inventory sync
 │   ├── Supply_Chain_and_Logistics/                # Vehicle routing problem (VRP), WMS inventory control
 │   ├── Enterprise_Systems_CRM_ERP/                # Salesforce Apex & LWC, HubSpot CRM API integration
-│   ├── Product_Management_and_Ops/                # PRD feature specification, user story mapping & backlog
+│   ├── Product_Management_and_Ops/                # PRD specs, Linear, runbooks, vendor review, user story mapping
 │   ├── Marketing_and_Growth/                      # Growth marketing, SEO, copywriting, ads, CRO
 │   ├── Customer_Operations_and_Support/           # Omnichannel helpdesk ticket routing, CSAT sentiment triage
 │   └── EdTech_and_Learning_Systems/               # SCORM & xAPI interoperability, Canvas & Moodle LMS integrations
@@ -96,8 +99,8 @@ agent-skills/
     ├── Security_Audit_and_Code_Review/            # Automated vulnerability discovery harness, source code auditing
     ├── Offensive_Security_and_Pentesting/         # Application pentesting, offensive security, malware analysis
     ├── DevSecOps_and_Supply_Chain_Security/       # SLSA L3, Syft/CycloneDX SBOM, Cosign, HashiCorp Vault
-    ├── Identity_and_Access_Management_IAM/        # OAuth 2.1 / OIDC security flows, JWT session hardening
-    └── Governance_Compliance_and_Legal_Tech/      # GDPR & CCPA privacy engineering, SOC 2 compliance automation
+    ├── Identity_and_Access_Management_IAM/        # OAuth 2.1/OIDC, JWT, DPoP, Sign in with Google, Microsoft Entra ID
+    └── Governance_Compliance_and_Legal_Tech/      # GDPR & CCPA privacy, SOC 2, Azure compliance automation
 ```
 
 ### How to Integrate & Use Skills in Your Projects

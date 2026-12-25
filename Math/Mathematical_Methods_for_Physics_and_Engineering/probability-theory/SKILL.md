@@ -1,5 +1,5 @@
 ---
-name: probability-theory
+name: probability-theory-methods
 description: Probability Theory in Mathematics (Probability & Statistics). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes.
 metadata:
   id: math.probability

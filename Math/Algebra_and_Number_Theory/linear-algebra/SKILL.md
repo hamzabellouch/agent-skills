@@ -1,5 +1,5 @@
 ---
-name: linear-algebra
+name: linear-algebra-foundations
 description: Vector spaces, linear maps, matrices, eigenvalues, eigenvectors, inner products, and SVD decomposition.
 metadata:
   category: Algebra and Number Theory

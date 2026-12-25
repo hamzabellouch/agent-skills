@@ -1,5 +1,5 @@
 ---
-name: partial-differential-equations
+name: pde-methods
 description: Partial Differential Equations in Mathematics (Differential Equations). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes.
 metadata:
   id: math.pdes

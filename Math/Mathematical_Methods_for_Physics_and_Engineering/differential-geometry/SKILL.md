@@ -1,5 +1,5 @@
 ---
-name: differential-geometry
+name: differential-geometry-methods
 description: Differential Geometry in Mathematics (Geometry). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes.
 metadata:
   id: math.differential_geometry

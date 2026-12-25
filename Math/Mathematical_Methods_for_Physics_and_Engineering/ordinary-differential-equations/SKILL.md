@@ -1,5 +1,5 @@
 ---
-name: ordinary-differential-equations
+name: ode-methods
 description: Ordinary Differential Equations in Mathematics (Differential Equations). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes.
 metadata:
   id: math.odes

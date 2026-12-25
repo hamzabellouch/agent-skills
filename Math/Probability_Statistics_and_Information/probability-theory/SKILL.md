@@ -1,5 +1,5 @@
 ---
-name: probability-theory
+name: probability-theory-foundations
 description: Probability spaces, random variables, distributions, expectation, Law of Large Numbers, and CLT.
 metadata:
   category: Probability Statistics and Information

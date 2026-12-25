@@ -1,5 +1,5 @@
 ---
-name: complex-analysis
+name: complex-analysis-methods
 description: Complex Analysis in Mathematics (Analysis). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes.
 metadata:
   id: math.complex_analysis

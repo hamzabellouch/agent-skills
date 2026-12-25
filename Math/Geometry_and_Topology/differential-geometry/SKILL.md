@@ -1,5 +1,5 @@
 ---
-name: differential-geometry
+name: differential-geometry-foundations
 description: Smooth manifolds, tangent bundles, Riemannian metrics, curvature tensors, and differential forms.
 metadata:
   category: Geometry and Topology

@@ -1,5 +1,5 @@
 ---
-name: partial-differential-equations
+name: pde-foundations
 description: Wave, heat, and Laplace PDEs, boundary value problems, Green functions, and separation of variables.
 metadata:
   category: Calculus and Mathematical Analysis

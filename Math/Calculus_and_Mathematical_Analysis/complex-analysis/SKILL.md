@@ -1,5 +1,5 @@
 ---
-name: complex-analysis
+name: complex-analysis-foundations
 description: Holomorphic functions, Cauchy-Riemann equations, contour integration, residues, and conformal maps.
 metadata:
   category: Calculus and Mathematical Analysis

@@ -1,5 +1,5 @@
 ---
-name: abstract-algebra
+name: abstract-algebra-foundations
 description: Algebraic structures, groups, rings, fields, ideals, Galois theory, and homomorphisms.
 metadata:
   category: Algebra and Number Theory

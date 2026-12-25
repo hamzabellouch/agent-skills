@@ -1,6 +1,6 @@
 ---
 name: special-relativity-postulates
-description: Special Relativity: Postulates in Relativity (Special). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes.
+description: "Special Relativity: Postulates in Relativity (Special). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes."
 metadata:
   id: rel.special.postulates
   domain: Relativity

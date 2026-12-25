@@ -1,5 +1,5 @@
 ---
-name: ordinary-differential-equations
+name: ode-foundations
 description: First/second order ODEs, linear systems, phase portraits, stability, and Laplace transforms.
 metadata:
   category: Calculus and Mathematical Analysis

@@ -1,6 +1,6 @@
 ---
 name: heat-transfer-conduction-convection-radiation
-description: Heat Transfer: Conduction, Convection, Radiation in Thermodynamics (Heat Transfer). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes.
+description: "Heat Transfer: Conduction, Convection, Radiation in Thermodynamics (Heat Transfer). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes."
 metadata:
   id: thermo.heat_transfer
   domain: Thermodynamics

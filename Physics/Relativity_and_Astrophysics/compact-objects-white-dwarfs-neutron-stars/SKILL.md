@@ -1,6 +1,6 @@
 ---
 name: compact-objects-white-dwarfs-neutron-stars
-description: Compact Objects: White Dwarfs, Neutron Stars, Black Holes in Astrophysics & Cosmology (Compact Objects). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes.
+description: "Compact Objects: White Dwarfs, Neutron Stars, Black Holes in Astrophysics & Cosmology (Compact Objects). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes."
 metadata:
   id: ast.compact_objects
   domain: Astrophysics & Cosmology

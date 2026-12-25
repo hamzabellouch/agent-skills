@@ -1,0 +1,31 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# Temporary clone/import artifacts
+*.temp_repo_*
+.temp_repo_*
+*.tmp
+*.bak
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key

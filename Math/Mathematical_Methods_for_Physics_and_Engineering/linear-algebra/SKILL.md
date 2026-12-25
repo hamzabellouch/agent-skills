@@ -1,5 +1,5 @@
 ---
-name: linear-algebra
+name: linear-algebra-methods
 description: Linear Algebra in Mathematics (Linear Algebra). Theoretical foundations, governing equations, analytical problem-solving methods, and typical archetypes.
 metadata:
   id: math.linear_algebra
