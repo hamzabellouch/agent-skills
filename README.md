@@ -16,7 +16,7 @@ A curated, categorized collection of 900+ production-grade **Agent Skills** adhe
 
 ### Repository Structure & Categories
 
-The skills in this repository are organized into 9 core pillars categorized by granular specialization:
+The skills in this repository are organized into 9 core pillars (64 domains) categorized by granular specialization:
 
 ```text
 agent-skills/
@@ -65,7 +65,7 @@ agent-skills/
 │   └── Testing_and_QA/                            # Playwright E2E, Cypress, k6 load testing, CI test reliability
 │
 ├── Design/                                        # UI/UX design systems, component styling, branding & visual assets
-│   └── UI_UX_and_Design_Systems/                  # Anti-slop UI, UI/UX Pro Max, brand kits, design taste, web artifacts
+│   └── UI_UX_and_Design_Systems/                  # Anti-slop UI, UI/UX Pro Max, Figma-to-code, brand kits, design taste, web artifacts
 │
 ├── Art/                                           # Digital art, generative algorithms, 3D, audio & video media
 │   ├── Generative_and_Algorithmic_Art/            # Algorithmic p5.js art, OpenAI imagegen, Slack GIF animations
@@ -77,7 +77,7 @@ agent-skills/
 ├── Reference/                                     # References, documentation, office automation & knowledge management
 │   ├── Personal_Knowledge_and_Notes/              # Obsidian markdown, bases, json-canvas, vault CLI
 │   ├── Document_Standards_and_Formats/            # Microsoft Word (docx), PDF, PowerPoint (pptx), Excel (xlsx)
-│   ├── Workspace_and_Productivity_Suites/         # Google Workspace (Gmail, Drive, Docs, Sheets, Keep, Tasks)
+│   ├── Workspace_and_Productivity_Suites/         # Google Workspace (Gmail, Drive, Docs, Sheets, Keep, Tasks), Notion
 │   ├── Technical_Writing_and_Documentation/       # AI humanizer, natural writing style calibration
 │   └── Methodologies_and_Interrogation/           # Requirements interviewing (interview-me), idea refinement
 │
@@ -96,7 +96,7 @@ agent-skills/
 │
 └── Security/                                      # Cybersecurity, code auditing, supply chain, IAM & compliance
     ├── Codex_Security/                            # OpenAI Codex security audit, diff scan, patch risk & threat modeling
-    ├── Security_Audit_and_Code_Review/            # Automated vulnerability discovery harness, source code auditing
+    ├── Security_Audit_and_Code_Review/            # Automated vulnerability discovery harness, OpenAI security best practices
     ├── Offensive_Security_and_Pentesting/         # Application pentesting, offensive security, malware analysis
     ├── DevSecOps_and_Supply_Chain_Security/       # SLSA L3, Syft/CycloneDX SBOM, Cosign, HashiCorp Vault
     ├── Identity_and_Access_Management_IAM/        # OAuth 2.1/OIDC, JWT, DPoP, Sign in with Google, Microsoft Entra ID
@@ -187,17 +187,17 @@ git clone https://github.com/hamzabellouch/agent-skills.git
     xcopy /E /I "C:\path\to\agent-skills\Programming\Software_Engineering_Practices" "C:\path\to\your-project\.claude\skills"
     ```
 
-* **Plugin Directory Flag:**
-  Pass the skill category path directly when launching Claude Code:
+* **Plugin Directory Flag (for plugin-packaged skills):**
+  For skills that include a `.claude-plugin/` manifest (such as `Reference/Technical_Writing_and_Documentation/humanizer`), you can pass the plugin directory directly:
 
   - **Linux / macOS:**
     ```bash
-    claude --plugin-dir /path/to/agent-skills/Programming/Software_Engineering_Practices
+    claude --plugin-dir /path/to/agent-skills/Reference/Technical_Writing_and_Documentation/humanizer
     ```
 
   - **Windows:**
     ```powershell
-    claude --plugin-dir "C:\path\to\agent-skills\Programming\Software_Engineering_Practices"
+    claude --plugin-dir "C:\path\to\agent-skills\Reference\Technical_Writing_and_Documentation\humanizer"
     ```
 
 ##### 3. Cursor IDE & Windsurf
@@ -247,6 +247,16 @@ Copy the desired skill folders into your project's `.codex/skills/` directory:
 * **LibreChat:** List local skill paths in your `librechat.yaml` under `skills.local`.
 
 
+
+### Validation & Contributing
+
+Run the included zero-dependency validator to check YAML frontmatter, spec limits, duplicates, and repository hygiene before opening a pull request:
+
+```bash
+python scripts/validate_skills.py
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and [LICENSE](LICENSE) (MIT) for guidelines and licensing details.
 
 ### Best Practices
 
