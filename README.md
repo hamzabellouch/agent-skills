@@ -3,7 +3,7 @@
 <h3 align="center">One Standard. Multiple AI Assistants. Instant Domain Expertise.</h3>
 
 <p align="center">
-Equip <b>Google Antigravity</b>, <b>Claude Code</b>, <b>Cursor</b>, <b>Gemini CLI</b>, <b>Codex CLI</b>, <b>Windsurf</b>, and <b>Cline</b> with 900+ production-grade, standard-compliant agent skills.
+Equip <b>Google Antigravity</b>, <b>Claude Code</b>, <b>Cursor</b>, <b>Gemini CLI</b>, <b>Codex CLI</b>, <b>Windsurf</b>, and <b>Cline</b> with 940+ production-grade, standard-compliant agent skills.
 </p>
 
 
@@ -11,18 +11,19 @@ Equip <b>Google Antigravity</b>, <b>Claude Code</b>, <b>Cursor</b>, <b>Gemini CL
 
 ## Overview
 
-A curated, categorized collection of 900+ production-grade **Agent Skills** adhering to the open [Agent Skills Specification](https://agentskills.io/). This library empowers AI coding agents and autonomous assistants—including **Google Antigravity**, **Claude Code**, **Cursor**, **Gemini CLI**, **Codex CLI**, **Windsurf**, and **Cline**—with deep domain expertise, multi-step workflows, deterministic quality gates, and automated tool integrations.
+A curated, categorized collection of 940+ production-grade **Agent Skills** adhering to the open [Agent Skills Specification](https://agentskills.io/). This library empowers AI coding agents and autonomous assistants—including **Google Antigravity**, **Claude Code**, **Cursor**, **Gemini CLI**, **Codex CLI**, **Windsurf**, and **Cline**—with deep domain expertise, multi-step workflows, deterministic quality gates, and automated tool integrations.
 
 
 ### Repository Structure & Categories
 
-The skills in this repository are organized into 9 core pillars (64 domains) categorized by granular specialization:
+The skills in this repository are organized into 9 core pillars (65 domains) categorized by granular specialization:
 
 ```text
 agent-skills/
 ├── Science/                                       # Natural sciences, health informatics, environment & earth sciences
-│   ├── Academic_Research_and_Methodology/         # Nature writing, academic peer review, research pipelines
-│   ├── BioTech_and_Health_Sciences/               # FHIR R4/R5, HL7, DICOM, Nextflow, single-cell RNA QC, scvi-tools
+│   ├── Academic_Research_and_Methodology/         # Nature writing, literature review, citations, scientific viz, HF papers
+│   ├── Chemistry_and_Materials/                   # RDKit cheminformatics, Cantera kinetics, Pymatgen materials science
+│   ├── BioTech_and_Health_Sciences/               # FHIR R4/R5, HL7, DICOM, Biopython, Nextflow, single-cell RNA QC, scvi-tools
 │   ├── Environmental_and_Energy_Science/          # GHG protocol carbon accounting, smart grid telemetry
 │   └── Geospatial_and_Earth_Sciences/             # PostGIS, GeoJSON, Mapbox spatial analysis & remote sensing
 │
@@ -53,16 +54,16 @@ agent-skills/
 │
 ├── Programming/                                   # Software engineering, backend, frontend, cloud, AI & low-level
 │   ├── Software_Engineering_Practices/            # Superpowers planning, TDD, code review, distributed architectures
-│   ├── Backend/                                   # FastAPI, Spring Boot, ASP.NET Core, gRPC, REST, Databases, Events
-│   ├── Frontend/                                  # Vue, Nuxt, Svelte, Responsive UI (DSH), Desktop (Tauri, Electron), i18n
-│   ├── Mobile/                                    # iOS SwiftUI, Android Jetpack Compose, Flutter, React Native Expo
-│   ├── Cloud_DevOps_and_Infrastructure/           # GCP, Azure (AKS/Compute/Storage/Deploy), AWS, Cloudflare, Vercel, Sentry
+│   ├── Backend/                                   # FastAPI, Spring Boot, ASP.NET Core, gRPC, REST, Supabase/PostgreSQL, Events
+│   ├── Frontend/                                  # React/Next.js (Vercel), Vue, Svelte, Transformers.js, Tauri/Electron, i18n
+│   ├── Mobile/                                    # iOS SwiftUI, Android Compose, Flutter, Dart, Firebase Crashlytics, Expo
+│   ├── Cloud_DevOps_and_Infrastructure/           # GCP, Firebase, Azure, AWS (Well-Architected/Serverless), Cloudflare, Vercel
 │   ├── Systems_and_Hardware/                      # Linux kernel, ESP32, LiteRT Google Tensor, FPGA EDA, Robotics (ROS 2)
-│   ├── AI_Engineering_and_Platforms/              # Google Gemini/Gemma, Anthropic Claude, OpenAI, Microsoft Foundry, DeepSeek, MCP
-│   ├── Data_Engineering/                          # PySpark, dbt, Airflow, DuckDB/Polars, Jupyter, SQL queries
+│   ├── AI_Engineering_and_Platforms/              # Gemini, Claude, OpenAI, Bedrock, Foundry, DeepSeek, Hugging Face, MCP
+│   ├── Data_Engineering/                          # PySpark, dbt, Airflow, NVIDIA cuDF/cuGraph, Jupyter, SQL queries
 │   ├── Web3_and_Blockchain/                       # Solidity & Foundry security, Anchor Solana Rust programs
 │   ├── Automation_and_Integration/                # n8n workflow automation, Zapier & Make integration patterns
-│   └── Testing_and_QA/                            # Playwright E2E, Cypress, k6 load testing, CI test reliability
+│   └── Testing_and_QA/                            # Playwright E2E, Cypress, k6, Dart unit tests, CI test reliability
 │
 ├── Design/                                        # UI/UX design systems, component styling, branding & visual assets
 │   └── UI_UX_and_Design_Systems/                  # Anti-slop UI, UI/UX Pro Max, Figma-to-code, brand kits, design taste, web artifacts
@@ -96,11 +97,11 @@ agent-skills/
 │
 └── Security/                                      # Cybersecurity, code auditing, supply chain, IAM & compliance
     ├── Codex_Security/                            # OpenAI Codex security audit, diff scan, patch risk & threat modeling
-    ├── Security_Audit_and_Code_Review/            # Automated vulnerability discovery harness, OpenAI security best practices
+    ├── Security_Audit_and_Code_Review/            # Automated audit harness, OpenAI best practices, Firebase rules auditor
     ├── Offensive_Security_and_Pentesting/         # Application pentesting, offensive security, malware analysis
     ├── DevSecOps_and_Supply_Chain_Security/       # SLSA L3, Syft/CycloneDX SBOM, Cosign, HashiCorp Vault
     ├── Identity_and_Access_Management_IAM/        # OAuth 2.1/OIDC, JWT, DPoP, Sign in with Google, Microsoft Entra ID
-    └── Governance_Compliance_and_Legal_Tech/      # GDPR & CCPA privacy, SOC 2, Azure compliance automation
+    └── Governance_Compliance_and_Legal_Tech/      # GDPR & CCPA privacy, SOC 2, AWS & Azure compliance automation
 ```
 
 ### How to Integrate & Use Skills in Your Projects
